@@ -1,14 +1,20 @@
 # Laboratory Report for Lab 1 of BAE305 Spring 2024
-# Lab 1 – Well-Equipped
+# Lab 4 - Go Big: Operational Amplifiers
 * By: Abbie Davidson and Natalie Willett
 
 # Summary
-Lab goal; summary of work performed; summary of outcome
-The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
+The goal of this lab was to learn how to construct amplifier and signal conditioning circuits using operational amplifiers (Op Amps). To do this, we built inverting amplifying, low gain, moderate gain, high gain, voltage follower, and integrating and differentiating circuits. We explored ___________ by measuring characteristics such as _____________. We also looked at signals using the oscilloscope to ______. Finally, we created a repository in GitHub to store the lab report. This report is stored in this repository as a wiki. Overall, we learned that ______.
 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
-4 Resistors, 4 Capacitors
+* A Bread Board
+• Two DC Power supplies
+• A Digital Multimeter
+• A Function Generator
+• An Oscilloscope
+• Resistors: 1 kΩ, 4.7 kΩ, 8.2 kΩ, 22 kΩ, two 68 kΩ, 220 kΩ, 330 kΩ, 1.5 MΩ
+• Capacitors: 1nF and 100 nF
+
+
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
