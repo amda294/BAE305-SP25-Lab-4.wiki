@@ -1,6 +1,6 @@
 # Laboratory Report for Lab 1 of BAE305 Spring 2024
 # Lab 1 – Well-Equipped
-* By: Carlos Jarro and Anna Conda
+* By: Abbie Davidson and Natalie Willett
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
@@ -40,31 +40,7 @@ This section deals with the method for obtaining your results. Make sure to be c
 * To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
 * To measure the capacitance of the capacitor we used the DMM in mode X.
 
-If your lab requires code then this sections should be the one that describes the code. Like this:
-```c++
-void recvWithEndMarker() {
-    static byte ndx = 0;
-    char endMarker = '\n';
-    char rc;
-    
-    while (mySerial.available() > 0 && newData == false) {
-        rc = mySerial.read();
 
-        if (rc != endMarker) {
-            receivedChars[ndx] = rc;
-            ndx++;
-            if (ndx >= numChars) {
-                ndx = numChars - 1;
-            }
-        }
-        else {
-            receivedChars[ndx] = '\0'; // terminate the string
-            ndx = 0;
-            newData = true;
-        }
-    }
-}
-```
 # Test Results
 The results obtained for step 1.1 of this lab are shown in the table below.
 
