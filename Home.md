@@ -7,12 +7,12 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
 
 # Materials
 * A Bread Board
-• Two DC Power supplies
-• A Digital Multimeter
-• A Function Generator
-• An Oscilloscope
-• Resistors: 1 kΩ, 4.7 kΩ, 8.2 kΩ, 22 kΩ, two 68 kΩ, 220 kΩ, 330 kΩ, 1.5 MΩ
-• Capacitors: 1nF and 100 nF
+* Two DC Power supplies
+* A Digital Multimeter
+* A Function Generator
+* An Oscilloscope
+* Resistors: 1 kΩ, 4.7 kΩ, 8.2 kΩ, 22 kΩ, two 68 kΩ, 220 kΩ, 330 kΩ, 1.5 MΩ
+* Capacitors: 1nF and 100 nF
 
 
 
