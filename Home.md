@@ -7,10 +7,6 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
 
 # Materials
 * A Bread Board
-* Two DC Power supplies
-* A Digital Multimeter
-* A Function Generator
-* An Oscilloscope
 * Resistors: 1 kΩ, 4.7 kΩ, 8.2 kΩ, 22 kΩ, two 68 kΩ, 220 kΩ, 330 kΩ, 1.5 MΩ
 * Capacitors: 1nF and 100 nF
 *  An LM741 Op Amp
@@ -40,7 +36,7 @@ Or perhaps a nicer smaller, centered image like this (using html):
 1. Fluke 87 V DMM
 2. Oscilloscope Tektronix TS2012
 3. Function Generator
-4. Power Supply
+4. 2 DC Power Supplies
 
 # Test Procedures
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
