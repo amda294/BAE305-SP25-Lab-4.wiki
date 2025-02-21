@@ -64,16 +64,18 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
 # Discussion
-Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
+Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean? Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
 
-We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
-
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
-
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
+Discussion Questions:
+a. Compare the performance of each amplifier circuit to its expected theoretical performance with
+regard to gain.
+b. Comment on the limits of op-amp circuits with respect to maximum output voltage.
+c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the
+negative voltage performance?
+d. Did the integrating and differentiating circuits perform the mathematical operations expected?
+Explain.
 
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
-We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
+In summary, we learned how to use Op Amps, its circuits, its limits, and applications. ________
