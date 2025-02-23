@@ -9,7 +9,7 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
 * A Bread Board
 * Resistors: 1 kΩ, 4.7 kΩ, 8.2 kΩ, 22 kΩ, two 68 kΩ, 220 kΩ, 330 kΩ, 1.5 MΩ
 * Capacitors: 1nF and 100 nF
-*  An LM741 Op Amp
+* An LM741 Op Amp
 * A 10 kΩ trimmer potentiometer
 
 
@@ -45,13 +45,20 @@ This section deals with the method for obtaining your results. Make sure to be c
 
 
 # Test Results
-The results obtained for step 1.1 of this lab are shown in the table below.
+The results obtained for Part 1, step 1 of this lab are shown in the table below.
 
-**Resistor Values Table**
-|Expected Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
-|----------|----------|----------|
-|100K|99.89K|Yes|
-|21|45|No|
+**Table 1: Vo vs. Vi data**
+|Vi (V)|Vo (V)|
+|----------|----------|
+|-14.99|14.15|
+|-14.01|14.14|
+|-12.07|12.19|
+|-5.036|5.098|
+|0.006|0.090|
+|5.096|-5.125|
+|12.01|-12.10|
+|14.09|-12.92|
+|14.90|-12.92|
    
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
