@@ -14,7 +14,8 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
 
 
 # Assembly Procedures
-1. 
+1. Assemble circuit 1 as shown below. Figure 1 shows the circuit diagram, and Figure 2 shows the circuit we assembled based on this diagram. 
+https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%201%20diagram.png
 
 
 
