@@ -14,22 +14,8 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
 
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
+1. 
 
-1. What *YOU* did. How *YOU* did it.
-2. We solder the resistors to a solder bread board.
-- We set the temperature of the soldering iron to 700 &deg;C.
-- We tinned the soldering iron.
-- We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
-
-![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg)
-
-Or perhaps a nicer smaller, centered image like this (using html):
-
-<p align="center">
-  <img src=https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg width=50%>
-</p>
 
 
 # Test Equipment
