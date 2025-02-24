@@ -37,7 +37,7 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
   <em>Figure 3: Circuit 2 Diagram</em>
 </p>
 <p align="center">
-<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%202.JPG">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%202.png">
 </p>
 <p align="center">
   <em>Figure 4: Circuit 2 layout</em>
@@ -51,7 +51,7 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
   <em>Figure 5: Circuit 3 Diagram</em>
 </p>
 <p align="center">
-<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%203.JPG">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%203.png">
 </p>
 <p align="center">
   <em>Figure 6: Circuit 3 layout</em>
@@ -65,7 +65,7 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
   <em>Figure 7: Circuit 4 Diagram</em>
 </p>
 <p align="center">
-<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%204.JPG">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%204.png">
 </p>
 <p align="center">
   <em>Figure 8: Circuit 4 layout</em>
@@ -79,7 +79,7 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
   <em>Figure 9: Circuit 5 Diagram</em>
 </p>
 <p align="center">
-<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%205.JPG">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%205.png">
 </p>
 <p align="center">
   <em>Figure 10: Circuit 5 layout</em>
@@ -93,7 +93,7 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
   <em>Figure 11: Circuit 6 Diagram</em>
 </p>
 <p align="center">
-<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%206.JPG">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%206.png">
 </p>
 <p align="center">
   <em>Figure 12: Circuit 6 layout</em>
