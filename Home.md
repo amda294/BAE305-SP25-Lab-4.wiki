@@ -133,6 +133,8 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
 
 1) To measure the different Vo and Vi values of circuit 1 in Part 1, Step 1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected to ground and either Vi or Vo, depending on the one we were trying to measure at the time. To get different values, we used a mini screwdriver to turn the screw on the potentiometer. This was done for 9 different values of Vi. The results of this are shown in Table 1 and Figure X in the Test Results section. 
 
+- To calculate the slope of the line for expected gain we used the formula Gain=-R<sub>f</sub>/R<sub>in</sub>, where R<sub>f</sub> is the 68 kΩ resistor, and R<sub>in</sub> is the other 68 kΩ resistor, leading to a slope of -1.
+
 2) To measure the gain of circuit 2 in Part 1, step 2, we connected the function generator to Vi and set it to 100mV and 2kHz. For the oscilloscope we connected channel 1 to Vi and channel 2 to Vo. Using the display on the oscilloscope, measure the wave peaks of both channel 1 and channel 2, and divide the peak of channel 2 over channel 1. 
 
 3) To calculate the gain of the circuit, we used the formula Gain=R<sub>f</sub>/R<sub>in</sub>. In this case R<sub>f</sub> is the 330 kΩ resistor, and R<sub>in</sub> is the 8.2 kΩ resistor. 
@@ -233,6 +235,14 @@ The results obtained for Part 1, step 1 of this lab are shown in the table below
 - For the calculated gain, after using the formula discussed in test procedures, the gain was found to be 1.5MΩ/1kΩ which is 1500.
 
 4. The results obtained for part 2, step 1 of this lab are shown below.
+
+**Table 2: Vo vs. Vi data**
+|Vi (V)|Vo (V)|
+|----------|----------|
+|0|0|
+|0.71|0.71|
+|1|1|
+
 - For the estimated gain, we found that the peak of channel 1 was 920 mV, and the peak of channel 2 was 920 mV. When we divided the two as discussed in test procedures, the gain was found to be 1. 
 
 5. The results obtained for part 2, step 2 of this lab are shown below. 
