@@ -28,6 +28,77 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
 <p align="center">
   <em>Figure 2: Circuit 1 layout</em>
 </p>
+2. We measured Vo and Vi at different points by adjusting the potentiometer.
+3. We built the circuit shown in Figure 3 below. The circuit included two resistors (8.2 kΩ and 330 kΩ) and an op amp. This circuit was connected to two DC power supplies. The layout of our board is shown below in Figure 4.
+<p align="center">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%202%20diagram.png">
+</p>
+<p align="center">
+  <em>Figure 3: Circuit 2 Diagram</em>
+</p>
+<p align="center">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%202.JPG">
+</p>
+<p align="center">
+  <em>Figure 4: Circuit 2 layout</em>
+</p>
+4. We connected the function generator and the oscilloscope to the circuit to measure the gain. 
+5. We built the circuit shown in Figure 5 below. The circuit included two resistors (1 kΩ and 1.5 MΩ) and an op amp. This circuit was connected to two DC power supplies. The layout of our board is shown below in Figure 6.
+<p align="center">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%203%20diagram.png">
+</p>
+<p align="center">
+  <em>Figure 5: Circuit 3 Diagram</em>
+</p>
+<p align="center">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%203.JPG">
+</p>
+<p align="center">
+  <em>Figure 6: Circuit 3 layout</em>
+</p>
+6. We connected the function generator and the oscilloscope to the circuit to measure the gain. 
+7. We built the circuit shown in Figure 7 below. The circuit included 1 resistor (68 kΩ) and an op amp. This circuit was connected to two DC power supplies. The layout of our board is shown below in Figure 8.
+<p align="center">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%204%20diagram.png">
+</p>
+<p align="center">
+  <em>Figure 7: Circuit 4 Diagram</em>
+</p>
+<p align="center">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%204.JPG">
+</p>
+<p align="center">
+  <em>Figure 8: Circuit 4 layout</em>
+</p>
+8. We connected the function generator and the oscilloscope to the circuit to estimate the gain. 
+9. We built the circuit shown in Figure 9 below. The circuit included 2 resistors (22 kΩ and 220 kΩ), a 1nF capacitor, and an op amp. This circuit was connected to two DC power supplies. The layout of our board is shown below in Figure 10.
+<p align="center">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%205%20diagram.png">
+</p>
+<p align="center">
+  <em>Figure 9: Circuit 5 Diagram</em>
+</p>
+<p align="center">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%205.JPG">
+</p>
+<p align="center">
+  <em>Figure 10: Circuit 5 layout</em>
+</p>
+10. We connected the function generator and oscilloscope to the circuit to observe the waveforms for several different waves. 
+11. We built the circuit shown in Figure 11 below. The circuit included 1 resistor (4.7 kΩ), a 100nF capacitor, and an op amp. This circuit was connected to two DC power supplies. The layout of our board is shown below in Figure 12.
+<p align="center">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%206%20diagram.png">
+</p>
+<p align="center">
+  <em>Figure 11: Circuit 6 Diagram</em>
+</p>
+<p align="center">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%206.JPG">
+</p>
+<p align="center">
+  <em>Figure 12: Circuit 6 layout</em>
+</p>
+
 
 
 # Test Equipment
