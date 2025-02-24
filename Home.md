@@ -237,7 +237,8 @@ Did you make any design decisions that had an impact on the results? How did the
 
 
 **a. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.**
-The first circuit we built was an inverting op amp circuit. _______________________
+
+Theoretical gain is calculated using the resistance of the _____ over the resistance of the _____. The actual gain was calculated ______.The first circuit we built was an inverting op amp circuit. _______________________
 The second circuit we built was a moderate gain op amp circuit _____.
 The third circuit we built was a high gain op amp circuit ____.
 The fourth circuit we built was a voltage follower op amp circuit ______.
