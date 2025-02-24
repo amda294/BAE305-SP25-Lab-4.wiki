@@ -291,15 +291,15 @@ Theoretical gain is calculated by dividing the resistance of the feedback resist
 
 **b. Comment on the limits of op-amp circuits with respect to maximum output voltage.**
 
-The maximum output voltage of an op-circuit is limited by the power supply, internal voltage drops, and _____. The output voltage cannot be greater than ____.
+The maximum output voltage of an op-circuit is limited by the power supply, internal voltage drops, and its saturation point. The output voltage cannot be greater than ____.
 
 **c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?**
 
-
+No, the LM741 op amp was not symmetric. When we observed the output voltage of the DC Voltage Sources that displayed on their screen, we noticed that they were not the same. One was approximately 14.99 V while the other was usually a little lower.
 
 **d. Did the integrating and differentiating circuits perform the mathematical operations expected? Explain.**
 
-
+In a differentiating circuit, the output voltage is directly proportional to the derivative of the input voltage. In an integrating circuit, the output voltage is directly proportional to the integral of the input voltage. Thus, if we the input voltage is a sine wave, a differentiating circuit's output voltage will be cosine ______, while an integrating circuit's output voltage will be negative cosine _____. In our differentiating circuit ________. Thus, it did perform the expected mathematical operation. In our integrating circuit, the ____________. Thus, the integrating circuit also performed the expected mathematical operation.
 
 
 # Conclusion
