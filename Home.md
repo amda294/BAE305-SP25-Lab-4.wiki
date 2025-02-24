@@ -291,18 +291,22 @@ Did you make any design decisions that had an impact on the results? How did the
 
 **a. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.**
 
-Theoretical gain is calculated by dividing the resistance of the feedback resistor over the resistance of the input resistor. The actual gain was calculated by dividing the output voltage over the input voltage. The true gain was typically lower than the theoretical gain. This is likely due to ______. The first circuit we built was an inverting op amp circuit. 
-
-
-The second circuit we built was a moderate gain op amp circuit. Its theoretical gain was 40.24 and its true gain was 32.5. The third circuit we built was a high gain op amp circuit. Its theoretical gain was 1500 and its true gain was 1364.49. The fourth circuit we built was a voltage follower op amp circuit. It's gain was both the
-The fifth circuit we built was integration op amp circuit _____.
-The final circuit we built was a differentiating op amp circuit ____.
+Theoretical gain is calculated by dividing the resistance of the feedback resistor over the resistance of the input resistor. The actual gain was calculated by dividing the output voltage over the input voltage. The true gain was typically lower than the theoretical gain. This is likely due to ______. The first circuit we built was an inverting op amp circuit. __________ The second circuit we built was a moderate gain op amp circuit. Its theoretical gain was 40.24 and its true gain was 32.5. The third circuit we built was a high gain op amp circuit. Its theoretical gain was 1500 and its true gain was 1364.49. The fourth circuit we built was a voltage follower op amp circuit. Its theoretical and true gain was 1. _____.
 
 
 
 **b. Comment on the limits of op-amp circuits with respect to maximum output voltage.**
+
+The maximum output voltage of an op-circuit is limited by the power supply, internal voltage drops, and _____. The output voltage cannot be greater than ____.
+
 **c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?**
+
+
+
 **d. Did the integrating and differentiating circuits perform the mathematical operations expected? Explain.**
+
+
+
 
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
