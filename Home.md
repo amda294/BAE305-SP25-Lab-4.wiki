@@ -72,8 +72,14 @@ The results obtained for Part 1, step 1 of this lab are shown in the table below
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean? Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
 
 Discussion Questions:
-a. Compare the performance of each amplifier circuit to its expected theoretical performance with
-regard to gain.
+a. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
+The first circuit we built was an inverting op amp circuit. _______________________
+The second circuit we built was a moderate gain op amp circuit _____.
+The third circuit we built was a high gain op amp circuit ____.
+The fourth circuit we built was a voltage follower op amp circuit ______.
+The fifth circuit we built was integration op amp circuit _____.
+The final circuit we built was a differentiating op amp circuit ____.
+
 b. Comment on the limits of op-amp circuits with respect to maximum output voltage.
 c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the
 negative voltage performance?
