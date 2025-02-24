@@ -165,19 +165,19 @@ XXXXXXXXXXXX
 
 5. The results obtained for part 2, step 2 of this lab are shown below. 
 <p align="center">
-<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%205%20sine20%wave.JPG">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%205%20sine%20wave.JPG">
 </p>
 <p align="center">
   <em>Figure X: Circuit 5 Sine Wave</em>
 </p>
 <p align="center">
-<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%205%20square20%wave.JPG">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%205%20square%20wave.JPG">
 </p>
 <p align="center">
   <em>Figure X: Circuit 5 Square Wave</em>
 </p>
 <p align="center">
-<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%205%20triangle20%wave.JPG">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%205%20triangle%20wave.JPG">
 </p>
 <p align="center">
   <em>Figure X: Circuit 5 Triangle Wave</em>
