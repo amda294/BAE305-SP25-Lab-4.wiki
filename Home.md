@@ -98,8 +98,7 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
 <p align="center">
   <em>Figure 12: Circuit 6 layout</em>
 </p>
-
-
+12. We connected the function generator and oscilloscope to the circuit to observe the waveforms for several different waves. 
 
 # Test Equipment
 1. Fluke 87 V DMM
@@ -108,10 +107,14 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
 4. 2 DC Power Supplies
 
 # Test Procedures
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
-* To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
-
+1) To measure the different Vo and Vi values of circuit 1 in Part 1, Step 1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected to ground and either Vi or Vo, depending on the one we were trying to measure at the time. To get different values, we used a mini screwdriver to turn the screw on the potentiometer. This was done for 9 different values of Vi. The results of this are shown in Table 1 and Figure X in the Test Results section. 
+2) To measure the gain of circuit 2 in Part 1, step 2, we connected the function generator to Vi and set it to 100mV and 2kHz. For the oscilloscope we connected channel 1 to Vi and channel 2 to Vo. Using the display on the oscilloscope, measure the wave peaks of both channel 1 and channel 2, and divide the peak of channel 2 over channel 1. 
+3) To calculate the gain of the circuit, we used the formula Gain=R<sub>f</sub>/R<sub>in</sub>. In this case R<sub>f</sub> is the 330 kΩ resistor, and R<sub>in</sub> is the 8.2 kΩ resistor. 
+4) To measure the gain of circuit 3 in Part 1, step 3, we connected the function generator to Vi and set it to 10mV and 2kHz. For the oscilloscope we connected channel 1 to Vi and channel 2 to Vo. Using the display on the oscilloscope, measure the wave peaks of both channel 1 and channel 2, and divide the peak of channel 2 over channel 1. 
+5) To calculate the gain of the circuit, we used the formula Gain=R<sub>f</sub>/R<sub>in</sub>. In this case R<sub>f</sub> is the 1.5 MΩ resistor, and R<sub>in</sub> is the 1 kΩ resistor. 
+6) To measure the different Vo and Vi values of circuit 4 in Part 2, Step 1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected to ground and either Vi or Vo, depending on the one we were trying to measure at the time.
+7) To estimate the gain of circuit 4 in Part 2, step 1, we connected the function generator to Vi and set it to 1V and 2kHz. For the oscilloscope we connected channel 1 to Vi and channel 2 to Vo. Using the display on the oscilloscope, measure the wave peaks of both channel 1 and channel 2, and divide the peak of channel 2 over channel 1. 
+8) To view the different waveforms in Part 2, step 2, we connected the function generator to Vi and set it to 1V and 2kHz. For the oscilloscope we connected channel 1 to Vi and channel 2 to Vo. To look at the waveforms on the oscilloscope, we switched between sine, square, and triangle waves on the function generator.
 
 # Test Results
 The results obtained for Part 1, step 1 of this lab are shown in the table below.
@@ -128,16 +131,21 @@ The results obtained for Part 1, step 1 of this lab are shown in the table below
 |12.01|-12.10|
 |14.09|-12.92|
 |14.90|-12.92|
-   
-2. The results obtained for step 1.2 of this lab are shown in the table below.
 
-**Capacitor Values Table**
-|Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
-|----------|----------|----------|
-|1|1.05|Yes|
-|0.0002|0.032|No|
+**Figure X: Vo vs. Vi Graph with Expected gain line**
+XXXXXXXXXXXX
 
-3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
+2. The results obtained for part 1, step 2 of this lab are shown below.
+- For the measured gain, we found that the peak of channel 1 was at 160 mV, and the peak of channel 2 was 5.20 V. When we divided the two as discussed in test procedures, the gain was found to be 32.5. 
+- For the calculated gain, after using the formula discussed in test procedures, the gain was found to be 330kΩ/8.2kΩ which is 40.24.
+
+3. The results obtained for part 1, step 3 of this lab are shown below.
+- For the measured gain, we found that the peak of channel 1 was at 10.7 mV, and the peak of channel 2 was 14.6 V. When we divided the two as discussed in test procedures, the gain was found to be 1364.49. 
+- For the calculated gain, after using the formula discussed in test procedures, the gain was found to be 1.5MΩ/1kΩ which is 1500.
+
+4. The results obtained for part 2, step 1 of this lab are shown below.
+- For the estimated gain, we found that the peak of channel 1 was 920 mV, and the peak of channel 2 was 920 mV. When we divided the two as discussed in test procedures, the gain was found to be 1. 
+
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean? Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
