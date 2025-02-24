@@ -131,7 +131,7 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
 
 # Test Procedures
 
-1) To measure the different Vo and Vi values of circuit 1 in Part 1, Step 1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected to ground and either Vi or Vo, depending on the one we were trying to measure at the time. To get different values, we used a mini screwdriver to turn the screw on the potentiometer. This was done for 9 different values of Vi. The results of this are shown in Table 1 and Figure X in the Test Results section. 
+1) To measure the different Vo and Vi values of circuit 1 in Part 1, Step 1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected to ground and either Vi or Vo, depending on the one we were trying to measure at the time. To get different values, we used a mini screwdriver to turn the screw on the potentiometer. This was done for 9 different values of Vi. The results of this are shown in Table 1 and Figure 19 in the Test Results section. 
 
 - To calculate the slope of the line for expected gain we used the formula Gain=-R<sub>f</sub>/R<sub>in</sub>, where R<sub>f</sub> is the 68 kΩ resistor, and R<sub>in</sub> is the other 68 kΩ resistor, leading to a slope of -1.
 
