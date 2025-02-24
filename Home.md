@@ -1,4 +1,4 @@
-# Laboratory Report for Lab 1 of BAE305 Spring 2024
+# Laboratory Report for Lab 4 of BAE305 Spring 2024
 # Lab 4 - Go Big: Operational Amplifiers
 * By: Abbie Davidson and Natalie Willett
 
