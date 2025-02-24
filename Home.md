@@ -22,7 +22,12 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
 <p align="center">
   <em>Figure 1: Circuit 1 Diagram</em>
 </p>
-
+<p align="center">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%201.JPG">
+</p>
+<p align="center">
+  <em>Figure 2: Circuit 1 layout</em>
+</p>
 
 
 # Test Equipment
