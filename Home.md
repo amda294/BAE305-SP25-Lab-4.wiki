@@ -291,10 +291,10 @@ Did you make any design decisions that had an impact on the results? How did the
 
 **a. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.**
 
-Theoretical gain is calculated using the resistance of the _____ over the resistance of the _____. The actual gain was calculated ______.The first circuit we built was an inverting op amp circuit. _______________________
-The second circuit we built was a moderate gain op amp circuit _____.
-The third circuit we built was a high gain op amp circuit ____.
-The fourth circuit we built was a voltage follower op amp circuit ______.
+Theoretical gain is calculated by dividing the resistance of the feedback resistor over the resistance of the input resistor. The actual gain was calculated by dividing the output voltage over the input voltage. The true gain was typically lower than the theoretical gain. This is likely due to ______. The first circuit we built was an inverting op amp circuit. 
+
+
+The second circuit we built was a moderate gain op amp circuit. Its theoretical gain was 40.24 and its true gain was 32.5. The third circuit we built was a high gain op amp circuit. Its theoretical gain was 1500 and its true gain was 1364.49. The fourth circuit we built was a voltage follower op amp circuit. It's gain was both the
 The fifth circuit we built was integration op amp circuit _____.
 The final circuit we built was a differentiating op amp circuit ____.
 
