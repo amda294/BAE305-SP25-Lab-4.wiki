@@ -17,7 +17,7 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
 1. We built the circuit shown in Figure 1 below. The circuit included two 68 kΩ resistors, a 10k potentiometer, and an op amp. This circuit was connected to two DC power supplies. The layout of our board is shown below in Figure 2. 
 - Since we couldn't set our DC power supply to be a 'negative' voltage, for the negative power supply we connected the red lead to ground, and the black lead to power. To connect the positive power supply, the red lead was connected to power and black was connected to ground.
 <p align="center">
-<img width=50% src="(https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%201%20diagram.png)">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%201%20diagram.png">
 </p>
 <p align="center">
   <em>Figure 1: Circuit 1 Diagram</em>
