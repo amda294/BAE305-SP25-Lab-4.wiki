@@ -133,7 +133,7 @@ The goal of this lab was to learn how to construct amplifier and signal conditio
 <p align="center">
   <em>Figure X: Function Generator settings for triangle wave</em>
 </p>
-9) To view the different waveforms in Part 2, step 3, we connected the function generator to Vi and set it to 1V and 1kHz. For the oscilloscope we connected channel 1 to Vi and channel 2 to Vo. To look at the waveforms on the oscilloscope, we switched between sine, square, and triangle waves on the function generator.
+9) To view the different waveforms in Part 2, step 3, we connected the function generator to Vi and set it to 1V and 4kHz. For the oscilloscope we connected channel 1 to Vi and channel 2 to Vo. To look at the waveforms on the oscilloscope, we switched between sine, square, and triangle waves on the function generator.
 <p align="center">
 <img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/FG%20sine%20wave%206.png">
 </p>
@@ -173,13 +173,16 @@ The results obtained for Part 1, step 1 of this lab are shown in the table below
 XXXXXXXXXXXX
 
 2. The results obtained for part 1, step 2 of this lab are shown below.
+
 - For the measured gain, we found that the peak of channel 1 was at 160 mV, and the peak of channel 2 was 5.20 V. When we divided the two as discussed in test procedures, the gain was found to be 32.5. This is shown below.
+
 <p align="center">
 <img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Oscilloscope%20Circuit%202.JPG">
 </p>
 <p align="center">
   <em>Figure X: Circuit 2 Oscilloscope Waves</em>
 </p>
+
 - For the calculated gain, after using the formula discussed in test procedures, the gain was found to be 330kΩ/8.2kΩ which is 40.24.
 
 3. The results obtained for part 1, step 3 of this lab are shown below.
@@ -207,6 +210,26 @@ XXXXXXXXXXXX
 </p>
 <p align="center">
   <em>Figure X: Circuit 5 Triangle Wave</em>
+</p>
+
+6. The results obtained for part 2, step 3 of this lab are shown below. 
+<p align="center">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%206%20sine%20wave.png">
+</p>
+<p align="center">
+  <em>Figure X: Circuit 6 Sine Wave</em>
+</p>
+<p align="center">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%206%20square%20wave.png">
+</p>
+<p align="center">
+  <em>Figure X: Circuit 6 Square Wave</em>
+</p>
+<p align="center">
+<img width=50% src="https://github.com/amda294/BAE305-SP25-Lab-4/blob/main/Circuit%206%20triangle%20wave.png">
+</p>
+<p align="center">
+  <em>Figure X: Circuit 6 Triangle Wave</em>
 </p>
 
 # Discussion
