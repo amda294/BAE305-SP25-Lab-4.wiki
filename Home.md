@@ -280,22 +280,19 @@ The results obtained for Part 1, step 1 of this lab are shown in the table below
 </p>
 
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean? Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
-
-
 **a. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.**
 
-Theoretical gain is calculated by dividing the resistance of the feedback resistor over the resistance of the input resistor. The actual gain was calculated by dividing the output voltage over the input voltage. The true gain was typically lower than the theoretical gain. This is likely due to ______. The first circuit we built was an inverting op amp circuit. __________ The second circuit we built was a moderate gain op amp circuit. Its theoretical gain was 40.24 and its true gain was 32.5. The third circuit we built was a high gain op amp circuit. Its theoretical gain was 1500 and its true gain was 1364.49. The fourth circuit we built was a voltage follower op amp circuit. Its theoretical and true gain was 1. _____.
+Theoretical gain is calculated by dividing the resistance of the feedback resistor over the resistance of the input resistor. The actual gain was calculated by dividing the output voltage over the input voltage. The true gain was typically lower than the theoretical gain. This is likely due to non-ideal components and internal resistances within the circuit. The first circuit we built was an inverting op amp circuit. We took data with multiple input voltages. When the input voltage was in the ________. The second circuit we built was a moderate gain op amp circuit. Its theoretical gain was 40.24 and its true gain was 32.5. The third circuit we built was a high gain op amp circuit. Its theoretical gain was 1500 and its true gain was 1364.49. The fourth circuit we built was a voltage follower op amp circuit. Its theoretical and true gain was 1, meaning its output voltage was the same as its input voltage.
 
 
 
 **b. Comment on the limits of op-amp circuits with respect to maximum output voltage.**
 
-The maximum output voltage of an op-circuit is limited by the power supply, internal voltage drops, and its saturation point. The output voltage cannot be greater than ____.
+The maximum output voltage of an op-circuit is limited by the power supply, internal voltage drops, and its saturation region. The output voltage cannot be greater than the power supply voltage. Since we do not use ideal components in our lab, internal resistances and voltage drops also limit the maximum output voltage. A circuit reaches its saturation region when it is no longer responding linearly to input voltages. In an inverting amplifier, like our first circuit, if the input voltage gets too high, the output voltage will clip because it has reached saturation. Clipping refers to the distortion that you see on an input-output voltage graph when the output voltage becomes flattened.
 
 **c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?**
 
-No, the LM741 op amp was not symmetric. When we observed the output voltage of the DC Voltage Sources that displayed on their screen, we noticed that they were not the same. One was approximately 14.99 V while the other was usually a little lower.
+No, the LM741 op amps are not symmetric because they are not ideal op amps. They have internal circuits that are not ideal. The internal resistance results in different performances in the positive and negative voltages. _________________
 
 **d. Did the integrating and differentiating circuits perform the mathematical operations expected? Explain.**
 
