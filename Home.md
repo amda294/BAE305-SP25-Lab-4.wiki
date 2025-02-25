@@ -3,7 +3,7 @@
 * By: Abbie Davidson and Natalie Willett
 
 # Summary
-The goal of this lab was to learn how to construct amplifier and signal conditioning circuits using operational amplifiers (Op Amps). To do this, we built inverting amplifying, low gain, moderate gain, high gain, voltage follower, and integrating and differentiating circuits. We explored ___________ by measuring characteristics such as _____________. We also looked at signals using the oscilloscope to ______. Finally, we created a repository in GitHub to store the lab report. This report is stored in this repository as a wiki. Overall, we learned that ______.
+The goal of this lab was to learn how to construct amplifier and signal conditioning circuits using operational amplifiers (Op Amps). To do this, we built inverting amplifying, low gain, moderate gain, high gain, voltage follower, and integrating and differentiating circuits. We explored the functions, limits, and gains of these circuits by measuring characteristics such as input and output voltage. We also looked at signals using the oscilloscope to determine the effect of frequency changes, as well as observe the behavior of integrating and differentiating op-amp circuits. Finally, we created a repository in GitHub to store the lab report. This report is stored in this repository as a wiki. Overall, we learned that the saturation region ___.
 
 # Materials
 * A Bread Board
@@ -302,4 +302,4 @@ In a differentiating circuit, the output voltage is directly proportional to the
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-In summary, we learned how to use Op Amps, its circuits, its limits, and applications. ________
+In summary, we accomplished our goal of learning how to use op-amps, how to build op-amp circuits, and the limits and applications of op-amps. We built four circuits (inverting, moderate gain, low gain, and voltage follower) to observe amplification affects from op-amps. We learned that amplifiers can be very useful when you need to magnify or alter voltages and signals. Additionally, we learned that there are limits to op-amp circuits such as the voltage source, internal resistances, and the op-amp's saturation region. The saturation region was a very important takeaway from this lab, since it hadn't been taught in depth up to this point. We learned that the saturation region is __________. Finally, we observed how integrating and differentiating op-amps can alter electrical signals. By using an oscilloscope, we were able to see that _______.
