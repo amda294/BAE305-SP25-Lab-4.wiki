@@ -296,7 +296,7 @@ No, the LM741 op amps are not symmetric because they are not ideal op amps. They
 
 **d. Did the integrating and differentiating circuits perform the mathematical operations expected? Explain.**
 
-In a differentiating circuit, the output voltage is directly proportional to the derivative of the input voltage. In an integrating circuit, the output voltage is directly proportional to the integral of the input voltage. Thus, if we the input voltage is a sine wave, a differentiating circuit's output voltage will be cosine ______, while an integrating circuit's output voltage will be negative cosine _____. In our differentiating circuit ________. Thus, it did perform the expected mathematical operation. In our integrating circuit, the ____________. Thus, the integrating circuit also performed the expected mathematical operation.
+In a differentiating circuit, the output voltage is directly proportional to the derivative of the input voltage. In an integrating circuit, the output voltage is directly proportional to the integral of the input voltage. Thus, if the input voltage is a sine wave, a differentiating circuit's output voltage will be a cosine wave, while an integrating circuit's output voltage will be a negative cosine wave. We observed this example with the oscilloscope. We could see that our differentiating circuit's output voltage produced a wave with a 90-degree phase shift compared to the input voltage. Thus, it did perform the expected mathematical operation. In our integrating circuit, the ____________. Thus, the integrating circuit also performed the expected mathematical operation.
 
 
 # Conclusion
